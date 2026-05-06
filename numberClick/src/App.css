@@ -1,0 +1,54 @@
+.game-container {
+  font-family: sans-serif;
+  padding: 20px;
+  max-width: 600px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+.controls div, .controls button {
+  margin-bottom: 10px;
+}
+
+.play-area {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border: 2px solid black;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.node {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #c44d56;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-color: white;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.node.clicked {
+  opacity: 0;
+  pointer-events: none; /* Không cho click lại */
+}
+
+/* Hiệu ứng khi chọn sai */
+.play-area.gameover .node {
+  border-color: red;
+  background-color: #ffe6e6;
+}
+
+.status-message {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #d32f2f;
+}
